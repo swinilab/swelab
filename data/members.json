@@ -90,13 +90,6 @@
           }
         },
         {
-          "name": "Henry Hoang",
-          "github": "KhueHoangMinh",
-          "links": {
-            "github": "https://github.com/KhueHoangMinh"
-          }
-        },
-        {
           "name": "Hussaini Mamman",
           "github": "hmamman",
           "links": {
@@ -192,6 +185,39 @@
           "links": {
             "github": "https://github.com/vungocbinh2009"
           }
+        }
+      ]
+    },
+    {
+      "id": "phd",
+      "title": "PhD students",
+      "members": []
+    },
+    {
+      "id": "master",
+      "title": "Master's students",
+      "members": []
+    },
+    {
+      "id": "undergrad",
+      "title": "Undergraduate researchers",
+      "members": []
+    },
+    {
+      "id": "alumni",
+      "title": "Alumni",
+      "members": [
+        {
+          "name": "Khue Minh Hoang",
+          "github": "KhueHoangMinh",
+          "links": {
+            "github": "https://github.com/KhueHoangMinh"
+          },
+          "aliases": [
+            "Minh Khue Hoang",
+            "Hoang Minh Khue",
+            "Henry Hoang"
+          ]
         },
         {
           "name": "Bcccch",
@@ -257,26 +283,6 @@
           }
         }
       ]
-    },
-    {
-      "id": "phd",
-      "title": "PhD students",
-      "members": []
-    },
-    {
-      "id": "master",
-      "title": "Master's students",
-      "members": []
-    },
-    {
-      "id": "undergrad",
-      "title": "Undergraduate researchers",
-      "members": []
-    },
-    {
-      "id": "alumni",
-      "title": "Alumni",
-      "members": []
     }
   ]
 }

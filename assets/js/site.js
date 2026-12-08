@@ -71,6 +71,91 @@ function toast(msg) {
   t._timer = setTimeout(() => t.classList.remove("show"), 1800);
 }
 
+/* ---------- motion ---------- */
+
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const canObserve = !reduceMotion && "IntersectionObserver" in window;
+
+// Fade elements up as they scroll into view; elements arriving together are staggered.
+const revealObserver = canObserve ? new IntersectionObserver((entries, obs) => {
+  entries.filter((e) => e.isIntersecting).forEach((e, k) => {
+    e.target.style.setProperty("--d", `${Math.min(k * 0.07, 0.5)}s`);
+    e.target.classList.add("in");
+    obs.unobserve(e.target);
+  });
+}, { rootMargin: "0px 0px -6% 0px", threshold: 0.08 }) : null;
+
+function reveal(nodes) {
+  if (!revealObserver) return;
+  for (const el of nodes) {
+    el.classList.add("reveal");
+    el.addEventListener("animationend", function done(ev) {
+      if (ev.target !== el) return;
+      el.classList.remove("reveal", "in");
+      el.style.removeProperty("--d");
+      el.removeEventListener("animationend", done);
+    });
+    revealObserver.observe(el);
+  }
+}
+
+function whenVisible(el, fn) {
+  if (!el) return;
+  if (!canObserve) { fn(); return; }
+  const obs = new IntersectionObserver((entries) => {
+    if (entries.some((e) => e.isIntersecting)) { obs.disconnect(); fn(); }
+  }, { threshold: 0.25 });
+  obs.observe(el);
+}
+
+// Count a number up from zero when it scrolls into view.
+function countUp(el, duration = 1300) {
+  const target = Number(el.textContent);
+  if (!canObserve || !Number.isFinite(target) || target === 0) return;
+  el.textContent = "0";
+  whenVisible(el, () => {
+    const start = performance.now();
+    const step = (now) => {
+      const p = Math.min((now - start) / duration, 1);
+      el.textContent = String(Math.round(target * (1 - Math.pow(1 - p, 3))));
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
+}
+
+function trackScroll() {
+  const header = $(".site-header");
+  const bar = $(".progress");
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const max = document.documentElement.scrollHeight - innerHeight;
+    header.classList.toggle("scrolled", scrollY > 8);
+    bar.style.setProperty("--p", max > 0 ? Math.min(scrollY / max, 1).toFixed(4) : 0);
+  };
+  addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
+}
+
+const LOGO_SVG = `<svg class="logo" viewBox="-4 -4 328 108" role="img" aria-label="SWE">
+  <path class="lg-s1" fill="#000" d="M78 0H31.5A31.5 31.5 0 0 0 31.5 63H46.5V37H31.5A5.5 5.5 0 0 1 31.5 26H78Z"/>
+  <path class="lg-s2" fill="#ED1C2E" d="M0 100H46.5A31.5 31.5 0 0 0 46.5 37V63A5.5 5.5 0 0 1 46.5 74H0Z"/>
+  <path class="lg-w" fill="#000" d="M90 0H118L134 53.33 150 0H178L194 53.33 210 0H238L208 100H180L164 46.67 148 100H120Z"/>
+  <path class="lg-e" fill="#ED1C2E" d="M250 0H320V26H276V37H312V63H276V74H320V100H250Z"/>
+  <circle class="lg-dot" fill="#ED1C2E" cx="164" cy="88.5" r="8.5"/>
+</svg>`;
+
+function logoIntro() {
+  // Play the logo animation once per browser session.
+  if (reduceMotion) return false;
+  try {
+    if (sessionStorage.getItem("swe-logo")) return false;
+    sessionStorage.setItem("swe-logo", "1");
+  } catch { /* storage blocked: just play it */ }
+  return true;
+}
+
 /* ---------- layout ---------- */
 
 function renderHeader() {
@@ -85,15 +170,17 @@ function renderHeader() {
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="index.html" aria-label="${SITE.name} home">
-          <img src="assets/img/logo-swe.svg" alt="SWE">
+          ${logoIntro() ? LOGO_SVG.replace('class="logo"', 'class="logo logo-intro"') : LOGO_SVG}
           <span class="brand-text"><strong>${SITE.longName}</strong><span>${SITE.org}</span></span>
         </a>
         <button class="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
         <nav class="nav">${links}</nav>
       </div>
+      <div class="progress" aria-hidden="true"></div>
     </header>`;
   const toggle = $(".nav-toggle");
   toggle.addEventListener("click", () => toggle.setAttribute("aria-expanded", String($(".nav").classList.toggle("open"))));
+  trackScroll();
 }
 
 function renderFooter() {
@@ -254,7 +341,7 @@ async function renderHome() {
     const bars = [];
     for (let y = c.first; y <= c.last; y++) {
       const n = perYear[y] || 0;
-      bars.push(`<div style="height:${(n / max) * 100}%"${n ? ` data-y="${y}" data-n="${n}"` : ""} title="${y}: ${n}"></div>`);
+      bars.push(`<div style="--h:${(n / max) * 100}%;--i:${y - c.first}"${n ? ` data-y="${y}" data-n="${n}"` : ""} title="${y}: ${n}"></div>`);
     }
     $("#chart").innerHTML = `
       <h3>Publications per year</h3>
@@ -265,6 +352,15 @@ async function renderHome() {
 
   const lead = (data.members.groups || []).find((g) => g.highlight)?.members?.[0];
   if (lead) $("#lead").innerHTML = leadCard(lead, { compact: true });
+
+  // Motion: count-up stats, self-drawing theme icons, growing bars, scroll reveals.
+  document.querySelectorAll("#hero-stats strong").forEach((el) => countUp(el));
+  const themesEl = $("#themes");
+  themesEl.querySelectorAll("svg *").forEach((s) => s.setAttribute("pathLength", "100"));
+  whenVisible(themesEl, () => themesEl.classList.add("draw"));
+  const barsEl = $(".bars");
+  if (barsEl) whenVisible(barsEl, () => barsEl.classList.add("grow"));
+  reveal(document.querySelectorAll(".band h2, #themes .theme, .section-title, #recent-pubs li, #chart, #recent-pubs + .btn, #lead"));
 }
 
 /* ---------- members ---------- */
@@ -327,6 +423,7 @@ async function renderMembersPage() {
     + (others.length ? "" : `<div class="notice"><p><strong>We are growing.</strong>
         Researchers and students of ${SITE.name} will be listed here soon. Interested in joining?
         Write to <a href="mailto:${SITE.email}">${SITE.email}</a>.</p></div>`);
+  reveal(el.querySelectorAll(":scope > .card, .group-title, .person, .notice"));
 }
 
 /* ---------- publications ---------- */
@@ -365,8 +462,9 @@ async function renderPublicationsPage() {
   $("#pub-summary").innerHTML = [
     [c.total, "Publications"], [c.journal, "Journal articles"], [c.conference, "Conference papers"], [`${c.first}–${c.last}`, "Years"],
   ].map(([n, l]) => `<div><strong>${esc(n)}</strong><span>${esc(l)}</span></div>`).join("");
+  document.querySelectorAll("#pub-summary strong").forEach((el) => countUp(el));
 
-  const years = [...new Set(pubs.map((p) => p.year).filter(Boolean))].sort().reverse();
+  const years =[...new Set(pubs.map((p) => p.year).filter(Boolean))].sort().reverse();
   const types = Object.keys(TYPE_LABELS).filter((t) => pubs.some((p) => p.type === t));
   $("#f-year").innerHTML = `<option value="">All years</option>${years.map((y) => `<option>${esc(y)}</option>`).join("")}`;
   $("#f-type").innerHTML = `<option value="">All types</option>${types.map((t) => `<option value="${t}">${TYPE_LABELS[t]}</option>`).join("")}`;
@@ -415,6 +513,7 @@ async function renderPublicationsPage() {
     listEl.innerHTML = [...byYear].map(([y, ps]) => `
       <div class="pub-year"><h2>${esc(y)}</h2><span>${ps.length} publication${ps.length === 1 ? "" : "s"}</span></div>
       <ul class="pub-list">${ps.map((p) => pubItem(p, data, themeTitles)).join("")}</ul>`).join("");
+    reveal(listEl.querySelectorAll(".pub-year, .pub"));
   }
 
   $("#f-q").addEventListener("input", (e) => { state.q = e.target.value.trim(); draw(); });
