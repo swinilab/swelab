@@ -1,5 +1,5 @@
 {
-  "_help": "Hand edits merged over data/publications.json (which the update script regenerates from OpenAlex). hide: OpenAlex IDs to drop (wrong author, duplicate preprint). overrides: fields to replace for an OpenAlex ID (title, year, type, venue, topics, pdf...). add: papers OpenAlex does not have; authors may be plain names. type is one of journal, conference, preprint, chapter, book, thesis, other.",
+  "_help": "Hand edits merged over data/publications.json (which the update script regenerates from OpenAlex). hide: OpenAlex IDs to drop (wrong author, duplicate preprint). overrides: fields to replace for an OpenAlex ID (title, year, type, venue, topics, pdf...). add: papers OpenAlex does not have yet (new or accepted papers); authors may be plain names; within a year they are listed before OpenAlex papers, in the order written here. Optional fields: status (e.g. 'To appear'), code (repository URL), links [{label, url}], topics [theme ids from research.json], doi, pdf. type is one of journal, conference, preprint, chapter, book, thesis, other. When OpenAlex later lists an added paper, delete it here to avoid a duplicate.",
   "hide": [
     "W4396838535"
   ],
@@ -8,6 +8,39 @@
     "W155215942": { "year": "2007", "venue": "SEAS DTC Technical Conference", "title": "RoDEx: Robust Data Exchange between UAVs and Sensors" }
   },
   "add": [
+    {
+      "id": "iciit2027-validation4llmagents",
+      "title": "A Benchmark for the Validation Capabilities of LLM-based Software Agents",
+      "authors": [],
+      "year": "2027",
+      "type": "conference",
+      "venue": "International Conference on Intelligent Information Technology (ICIIT 2027)",
+      "status": "To appear",
+      "code": "https://github.com/swinilab/validation4llmagents",
+      "topics": ["agentic", "ai4se"]
+    },
+    {
+      "id": "rivf2026-llmagent4code",
+      "title": "Towards Architecture-Driven Code Generation with LLM-based Coding Agent: An Empirical Study",
+      "authors": ["Cong Van Nguyen", "Duc Minh Le", "Manh Duc Nguyen", "Khue Minh Hoang"],
+      "year": "2026",
+      "type": "conference",
+      "venue": "RIVF International Conference on Computing and Communication Technologies (RIVF 2026)",
+      "code": "https://github.com/swinilab/llmagent4code",
+      "links": [{ "label": "Tech report", "url": "https://drive.google.com/file/d/14LbqCPxYrkw3Q2xwxmNWQURzb3qXWjV2" }],
+      "topics": ["agentic", "ai4se", "architecture"]
+    },
+    {
+      "id": "csonet2026-modeltwin",
+      "title": "LLM-Augmented Model-Twin Software Development: A Domain-Driven Design Approach",
+      "authors": ["Cong Nguyen Van", "Duc Minh Le", "Trong Hieu Tran", "Duc Le Anh", "Lam Nguyen Nhat", "Hai Tran Minh", "Chris Vu Huy"],
+      "year": "2026",
+      "type": "conference",
+      "venue": "International Conference on Computational Data and Social Networks (CSoNet 2026)",
+      "code": "https://github.com/jdomainapp/jdai-genmt",
+      "links": [{ "label": "Paper", "url": "https://drive.google.com/file/d/1W8kyR4jXx6siM05SkuXMR_JgC96FfBC8" }],
+      "topics": ["agentic", "ai4se", "ddd"]
+    },
     {
       "id": "scholar-rodex-2008",
       "title": "RoDEx: Robust Data Exchange for Unreliable Networks",

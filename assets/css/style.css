@@ -194,6 +194,7 @@ img.avatar::after { display: none; }
 .badge-conference { background: var(--red); border-color: var(--red); color: #fff; }
 .badge-preprint, .badge-chapter, .badge-book, .badge-thesis, .badge-other { background: var(--soft); }
 .badge-topic { color: var(--muted); }
+.badge-status { color: var(--red); border-color: var(--red); }
 .pub-title { font-weight: 700; color: var(--ink); font-size: 1.02rem; line-height: 1.4; }
 .pub-title a { color: var(--ink); }
 .pub-title a:hover { color: var(--red); }

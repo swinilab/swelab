@@ -143,8 +143,9 @@ function buildData(raw, extra, members, research) {
   }
   const hidden = new Set(extra.hide || []);
   const overrides = extra.overrides || {};
-  const pubs = [...(raw.items || []).filter((p) => !hidden.has(p.id)), ...(extra.add || [])].map((p) => {
-    const pub = { ...p, ...(overrides[p.id] || {}) };
+  const added = (extra.add || []).map((p) => ({ ...p, manual: true }));
+  const pubs = [...added, ...(raw.items || []).filter((p) => !hidden.has(p.id))].map((p, i) => {
+    const pub = { ...p, ...(overrides[p.id] || {}), order: i };
     pub.year = String(pub.year || "");
     pub.type = pub.type || "other";
     pub.authors = (pub.authors || []).map((a) => (typeof a === "string" ? { name: a } : a));
@@ -154,7 +155,9 @@ function buildData(raw, extra, members, research) {
     }
     return pub;
   });
-  pubs.sort((a, b) => (b.year + (b.date || "")).localeCompare(a.year + (a.date || "")));
+  // Newest year first; within a year, hand-added (newest, not yet indexed) papers first, then by date.
+  pubs.sort((a, b) => b.year.localeCompare(a.year) || (b.manual === true) - (a.manual === true)
+    || (b.date || "").localeCompare(a.date || "") || a.order - b.order);
   const isMember = (a) => (a.openalex && memberIds.has(a.openalex)) || memberNames.has(normName(a.name));
   return { raw, pubs, members, themes, isMember };
 }
@@ -225,11 +228,13 @@ async function renderHome() {
       <p>${esc(t.summary)}</p>
     </a>`).join("");
 
+  // Selected publications: the most recent ones, newest first.
   $("#recent-pubs").innerHTML = `<ul class="recent">${data.pubs.slice(0, 6).map((p) => {
     const url = pubUrl(p);
+    const extras = [p.status, p.code && `<a href="${esc(p.code)}">Code</a>`].filter(Boolean);
     return `<li><div class="yr">${esc(p.year)}</div><div>
       <div class="t">${url ? `<a href="${esc(url)}">${esc(p.title)}</a>` : esc(p.title)}</div>
-      <div class="v">${esc(p.venue || TYPE_LABELS[p.type])}</div></div></li>`;
+      <div class="v">${esc(p.venue || TYPE_LABELS[p.type])}${extras.length ? ` · ${extras.map((x) => (x === p.status ? esc(x) : x)).join(" · ")}` : ""}</div></div></li>`;
   }).join("")}</ul>`;
 
   if (c.first) {
@@ -318,17 +323,20 @@ function pubItem(p, data, themeTitles) {
   const url = pubUrl(p);
   const authors = p.authors.map((a) => (data.isMember(a) ? `<strong>${esc(a.name)}</strong>` : esc(a.name))).join(", ");
   const badges = [`<span class="badge badge-${esc(p.type)}">${esc(TYPE_LABELS[p.type] || "Other")}</span>`,
-    ...p.topics.map((t) => `<span class="badge badge-topic">${esc(themeTitles[t] || t)}</span>`)].join("");
+    p.status && `<span class="badge badge-status">${esc(p.status)}</span>`,
+    ...p.topics.map((t) => `<span class="badge badge-topic">${esc(themeTitles[t] || t)}</span>`)].filter(Boolean).join("");
   const links = [
     p.doi && `<a href="https://doi.org/${esc(p.doi)}">DOI</a>`,
     !p.doi && p.url && `<a href="${esc(p.url)}">Link</a>`,
     p.pdf && `<a href="${esc(p.pdf)}">PDF</a>`,
+    p.code && `<a href="${esc(p.code)}">Code</a>`,
+    ...(p.links || []).map((l) => `<a href="${esc(l.url)}">${esc(l.label)}</a>`),
     `<button type="button" data-bib="${esc(p.id)}">Copy BibTeX</button>`,
   ].filter(Boolean).join("");
   return `<li class="pub">
       <div class="pub-badges">${badges}</div>
       <div class="pub-title">${url ? `<a href="${esc(url)}">${esc(p.title)}</a>` : esc(p.title)}</div>
-      <div class="pub-authors">${authors}</div>
+      ${authors ? `<div class="pub-authors">${authors}</div>` : ""}
       ${venueLine(p) ? `<div class="pub-venue">${esc(venueLine(p))}</div>` : ""}
       <div class="pub-links">${links}</div>
     </li>`;
