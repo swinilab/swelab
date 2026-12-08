@@ -34,6 +34,37 @@
       ]
     },
     {
+      "id": "staff",
+      "title": "Lecturers",
+      "members": [
+        {
+          "name": "Cong Nguyen Van",
+          "role": "Lecturer",
+          "github": "congnv8192",
+          "aliases": [
+            "Cong Van Nguyen",
+            "Van Cong Nguyen",
+            "Nguyen Van Cong"
+          ],
+          "links": {
+            "github": "https://github.com/congnv8192"
+          }
+        },
+        {
+          "name": "Van Dai Pham",
+          "role": "Lecturer",
+          "github": "vandaipham",
+          "aliases": [
+            "Pham Van Dai",
+            "Van Dai"
+          ],
+          "links": {
+            "github": "https://github.com/vandaipham"
+          }
+        }
+      ]
+    },
+    {
       "id": "members",
       "title": "Members",
       "members": [
@@ -94,11 +125,31 @@
           }
         },
         {
+          "name": "Nguyen Anh Duc",
+          "github": "denisle06",
+          "links": {
+            "github": "https://github.com/denisle06"
+          },
+          "aliases": [
+            "Anh Duc Nguyen"
+          ]
+        },
+        {
           "name": "Nguyen Dinh Tung Duong",
           "github": "sunnie2266",
           "links": {
             "github": "https://github.com/sunnie2266"
           }
+        },
+        {
+          "name": "Nguyen Duc Manh",
+          "github": "Bill2926",
+          "links": {
+            "github": "https://github.com/Bill2926"
+          },
+          "aliases": [
+            "Duc Manh Nguyen"
+          ]
         },
         {
           "name": "nhatlam",
@@ -129,13 +180,6 @@
           }
         },
         {
-          "name": "Van Dai",
-          "github": "vandaipham",
-          "links": {
-            "github": "https://github.com/vandaipham"
-          }
-        },
-        {
           "name": "Vu Xuan Sang",
           "github": "104180388",
           "links": {
@@ -161,27 +205,6 @@
           "github": "bharlow058",
           "links": {
             "github": "https://github.com/bharlow058"
-          }
-        },
-        {
-          "name": "Bill2926",
-          "github": "Bill2926",
-          "links": {
-            "github": "https://github.com/Bill2926"
-          }
-        },
-        {
-          "name": "congnv8192",
-          "github": "congnv8192",
-          "links": {
-            "github": "https://github.com/congnv8192"
-          }
-        },
-        {
-          "name": "denisle06",
-          "github": "denisle06",
-          "links": {
-            "github": "https://github.com/denisle06"
           }
         },
         {
@@ -234,11 +257,6 @@
           }
         }
       ]
-    },
-    {
-      "id": "staff",
-      "title": "Academic staff",
-      "members": []
     },
     {
       "id": "phd",
