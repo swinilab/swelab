@@ -90,24 +90,10 @@
           }
         },
         {
-          "name": "Hussaini Mamman",
-          "github": "hmamman",
-          "links": {
-            "github": "https://github.com/hmamman"
-          }
-        },
-        {
           "name": "HuyVu",
           "github": "SoujuRei",
           "links": {
             "github": "https://github.com/SoujuRei"
-          }
-        },
-        {
-          "name": "Martelle",
-          "github": "MartelleV",
-          "links": {
-            "github": "https://github.com/MartelleV"
           }
         },
         {
@@ -159,13 +145,6 @@
           }
         },
         {
-          "name": "Thant Zin Moe",
-          "github": "tzm5414",
-          "links": {
-            "github": "https://github.com/tzm5414"
-          }
-        },
-        {
           "name": "tranminhhai",
           "github": "0ceanya",
           "links": {
@@ -177,13 +156,6 @@
           "github": "104180388",
           "links": {
             "github": "https://github.com/104180388"
-          }
-        },
-        {
-          "name": "Vũ Ngọc Bình",
-          "github": "vungocbinh2009",
-          "links": {
-            "github": "https://github.com/vungocbinh2009"
           }
         }
       ]
