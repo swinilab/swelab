@@ -1,0 +1,40 @@
+{
+  "_help": "Research themes, shown on the home page and used as the Topic filter on publications.html. A publication gets a theme when its title or venue contains one of the 'match' phrases (case-insensitive), or when publications-extra.json sets its topics. icon: agent | code | model | architecture | car.",
+  "themes": [
+    {
+      "id": "agentic",
+      "title": "Verifiable Agentic AI",
+      "summary": "Frameworks, methods and tools that make AI agents' plans, actions and outputs checkable. Our current focus.",
+      "icon": "agent",
+      "match": ["agentic", "ai agent", "multi-agent", "verifiable", "llm-based agent"]
+    },
+    {
+      "id": "ai4se",
+      "title": "AI for Software Engineering",
+      "summary": "Generative AI for specification, design, code generation and assessment of software.",
+      "icon": "code",
+      "match": ["generative ai", "code generation", "automatic grading", "large language model", "llm"]
+    },
+    {
+      "id": "ddd",
+      "title": "Domain-Driven & Model-Driven Engineering",
+      "summary": "Domain models, DSLs and annotations that generate working software modules.",
+      "icon": "model",
+      "match": ["domain-driven", "domain driven", "domain-specific", "domain specific", "domain-oriented", "domain language", "annotation", "use case", "single page application", "jdomainapp", "specification language", "meta-attributes", "metadata-based", "generative software", "model-based", "modelling abstractions"]
+    },
+    {
+      "id": "architecture",
+      "title": "Software Architecture & Microservices",
+      "summary": "Modular, tree-based architectures for large, evolving software systems.",
+      "icon": "architecture",
+      "match": ["microservice", "architecture", "full stack", "restful", "nosql", "service-based"]
+    },
+    {
+      "id": "applied",
+      "title": "Applied AI",
+      "summary": "Machine learning for intelligent transport: driver behaviour and driver-assistance systems.",
+      "icon": "car",
+      "match": ["eco-driv", "driver", "adas", "driving"]
+    }
+  ]
+}

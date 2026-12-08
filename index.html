@@ -3,9 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Swinburne Software Lab</title>
+  <title>SWE Lab — Software Lab, Swinburne Vietnam</title>
+  <meta name="description" content="SWE Lab (Software Lab) at Swinburne Vietnam develops verifiable agentic AI frameworks, methods and tools, first for software engineering, then for other domains.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
 </head>
-<body>
-  hello
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <span class="eyebrow">SWE Lab · Software Lab</span>
+        <h1>Verifiable agentic AI, for <span class="red">software engineering</span> and beyond.</h1>
+        <p class="lead">We are currently focusing on developing verifiable agentic AI frameworks, methods and tools:
+          first for software engineering, then generalisable to other domains.</p>
+        <p class="led">Led by <a href="members.html">Dr. Duc Minh Le</a> · Swinburne Vietnam</p>
+        <div class="btn-row">
+          <a class="btn btn-red" href="publications.html">Publications <span class="arrow"></span></a>
+          <a class="btn btn-dark" href="members.html">Members <span class="arrow"></span></a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-label">Research by the numbers</div>
+        <div class="stats" id="hero-stats"></div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <h2>What we study</h2>
+        <div class="themes" id="themes"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Publications</span>
+          <h2>Recent publications</h2>
+        </div>
+        <div class="grid-2-1">
+          <div>
+            <div id="recent-pubs"></div>
+            <a class="btn btn-dark" href="publications.html">All publications <span class="arrow"></span></a>
+          </div>
+          <div class="card chart" id="chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">People</span>
+          <h2>Meet the lab</h2>
+        </div>
+        <div class="card" id="lead"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
 </body>
 </html>

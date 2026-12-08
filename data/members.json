@@ -1,0 +1,33 @@
+{
+  "_help": "Lab members, shown on members.html and used to bold names in publications. Groups with no members are hidden. Fields: name, role, affiliation, bio, interests[], photo (path, e.g. assets/img/people/x.jpg), openalex (OpenAlex author ID: publications are fetched for it), scholar (Google Scholar user ID), aliases[] (other spellings of the name in author lists), links {website, github, email}.",
+  "groups": [
+    {
+      "id": "lead",
+      "title": "Head of Lab",
+      "highlight": true,
+      "members": [
+        {
+          "name": "Dr. Duc Minh Le",
+          "role": "Head of Lab",
+          "affiliation": "Swinburne Vietnam, FPT University",
+          "bio": "Dr. Duc Minh Le leads SWE Lab. His research spans AI for software engineering, domain-driven software engineering and microservices architecture, including the jDomainApp domain-driven software framework.",
+          "interests": [
+            "AI for software engineering",
+            "Domain-driven software engineering",
+            "Microservices architecture"
+          ],
+          "photo": "",
+          "openalex": "A5075098210",
+          "scholar": "00lG87wAAAAJ",
+          "aliases": ["Duc Minh Le", "Duc-Minh Le", "D. M. Le", "DM Le", "M. Le Duc"],
+          "links": {}
+        }
+      ]
+    },
+    { "id": "staff", "title": "Academic staff", "members": [] },
+    { "id": "phd", "title": "PhD students", "members": [] },
+    { "id": "master", "title": "Master's students", "members": [] },
+    { "id": "undergrad", "title": "Undergraduate researchers", "members": [] },
+    { "id": "alumni", "title": "Alumni", "members": [] }
+  ]
+}

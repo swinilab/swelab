@@ -1,0 +1,1028 @@
+{
+ "generated": "2026-12-08T08:05:49Z",
+ "source": "OpenAlex",
+ "authors": [
+  {
+   "name": "Dr. Duc Minh Le",
+   "openalex": "A5075098210"
+  }
+ ],
+ "items": [
+  {
+   "id": "W7223924692",
+   "title": "Benchmarking Imbalance-Handling Strategies for Multi-Class Eco-Driver Classification",
+   "authors": [
+    {
+     "name": "Md Mohibul Alam",
+     "openalex": "A5147441634"
+    },
+    {
+     "name": "Abdullateef Oluwagbemiga Balogun",
+     "openalex": "A5018768322"
+    },
+    {
+     "name": "Noreen Izza Arshad",
+     "openalex": "A5034768443"
+    },
+    {
+     "name": "Hussaini Mamman",
+     "openalex": "A5036007265"
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Van Dai Pham",
+     "openalex": "A5017967256"
+    }
+   ],
+   "year": "2026",
+   "date": "2026-08-01",
+   "type": "conference",
+   "venue": "",
+   "volume": "",
+   "issue": "",
+   "pages": "1-7",
+   "doi": "10.1109/icsl-dsga70378.2026.11736772",
+   "url": "https://doi.org/10.1109/icsl-dsga70378.2026.11736772",
+   "pdf": ""
+  },
+  {
+   "id": "W7203664622",
+   "title": "A Comparative Analysis of Machine Learning, Deep Learning, and Metaheuristic-Based Ensemble Learning for Driver Behavior Profiling on UAH-DriveSet",
+   "authors": [
+    {
+     "name": "Md Mohibul Alam",
+     "openalex": "A5147441634"
+    },
+    {
+     "name": "Abdullateef Oluwagbemiga Balogun",
+     "openalex": "A5018768322"
+    },
+    {
+     "name": "Noreen Izza Arshad",
+     "openalex": "A5034768443"
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Van Dai Pham",
+     "openalex": "A5017967256"
+    },
+    {
+     "name": "Ngoc Binh Vu",
+     "openalex": "A5147415799"
+    }
+   ],
+   "year": "2026",
+   "date": "2026-03-05",
+   "type": "conference",
+   "venue": "International Conference on Intelligent Information Technology (ICIIT)",
+   "volume": "",
+   "issue": "",
+   "pages": "12-18",
+   "doi": "10.1145/3805862.3805865",
+   "url": "https://doi.org/10.1145/3805862.3805865",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805862.3805865"
+  },
+  {
+   "id": "W7203673724",
+   "title": "Modularly Constructing Tree-Based Microservices with Domain Driven Design Patterns",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    }
+   ],
+   "year": "2026",
+   "date": "2026-03-05",
+   "type": "conference",
+   "venue": "International Conference on Intelligent Information Technology (ICIIT)",
+   "volume": "",
+   "issue": "",
+   "pages": "92-101",
+   "doi": "10.1145/3805862.3805877",
+   "url": "https://doi.org/10.1145/3805862.3805877",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805862.3805877"
+  },
+  {
+   "id": "W7203724992",
+   "title": "A Cluster-then-label framework for automatic classification of driver behavior",
+   "authors": [
+    {
+     "name": "Binh Ngoc Vu",
+     "openalex": "A5147377413"
+    },
+    {
+     "name": "Manh Toan Nguyen",
+     "openalex": "A5041022685"
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Abdullateef Oluwagbemiga Balogun",
+     "openalex": "A5018768322"
+    }
+   ],
+   "year": "2026",
+   "date": "2026-03-05",
+   "type": "conference",
+   "venue": "International Conference on Intelligent Information Technology (ICIIT)",
+   "volume": "",
+   "issue": "",
+   "pages": "281-287",
+   "doi": "10.1145/3805862.3805906",
+   "url": "https://doi.org/10.1145/3805862.3805906",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805862.3805906"
+  },
+  {
+   "id": "W7203728146",
+   "title": "Towards Architecture-Driven Code Generation with Generative AI: An Empirical Study",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Chi Le Yen Pham",
+     "openalex": "A5147399994"
+    },
+    {
+     "name": "Sang Duc Truong",
+     "openalex": "A5147446836"
+    },
+    {
+     "name": "An Phan Hoang Vu",
+     "openalex": "A5147389772"
+    }
+   ],
+   "year": "2026",
+   "date": "2026-03-05",
+   "type": "conference",
+   "venue": "International Conference on Intelligent Information Technology (ICIIT)",
+   "volume": "",
+   "issue": "",
+   "pages": "102-108",
+   "doi": "10.1145/3805862.3805878",
+   "url": "https://doi.org/10.1145/3805862.3805878",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805862.3805878"
+  },
+  {
+   "id": "W7215130898",
+   "title": "Meta-Probabilistic Stacking for Eco-Driving Behavior Profiling",
+   "authors": [
+    {
+     "name": "Md Mohibul Alam",
+     "openalex": "A5147441634"
+    },
+    {
+     "name": "Abdullateef Oluwagbemiga Balogun",
+     "openalex": "A5018768322"
+    },
+    {
+     "name": "Noreen Izza Arshad",
+     "openalex": "A5153856889"
+    },
+    {
+     "name": "Hussaini Mamman",
+     "openalex": "A5036007265"
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Van Dai Pham",
+     "openalex": "A5154098766"
+    },
+    {
+     "name": "Manh Toan Nguyen",
+     "openalex": "A5153800274"
+    }
+   ],
+   "year": "2026",
+   "date": "2026-01-01",
+   "type": "journal",
+   "venue": "International Journal of Advanced Computer Science and Applications",
+   "volume": "17",
+   "issue": "9",
+   "pages": "",
+   "doi": "10.14569/ijacsa.2026.0170979",
+   "url": "https://doi.org/10.14569/ijacsa.2026.0170979",
+   "pdf": ""
+  },
+  {
+   "id": "W7242203283",
+   "title": "Beyond Within-Dataset Accuracy: Leakage-Controlled and Cross-Dataset Evaluation of Deep Learning Models for Driver Drowsiness Detection",
+   "authors": [
+    {
+     "name": "Md. Mohibul Alam",
+     "openalex": "A5165873676"
+    },
+    {
+     "name": "Abdullateef Oluwagbemiga Balogun",
+     "openalex": "A5018768322"
+    },
+    {
+     "name": "Noreen Izza Arshad",
+     "openalex": "A5034768443"
+    },
+    {
+     "name": "Hussaini Mamman",
+     "openalex": "A5036007265"
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Van Dai Pham",
+     "openalex": "A5017967256"
+    },
+    {
+     "name": "Manh Toan Nguyen",
+     "openalex": "A5041022685"
+    }
+   ],
+   "year": "2026",
+   "date": "2026-01-01",
+   "type": "journal",
+   "venue": "Computer Modeling in Engineering & Sciences",
+   "volume": "",
+   "issue": "",
+   "pages": "1-10",
+   "doi": "10.32604/cmes.2026.093611",
+   "url": "https://doi.org/10.32604/cmes.2026.093611",
+   "pdf": "https://cdn.techscience.cn/files/onlinefirst/2026/12.2/TSP_CMES_93611/TSP_CMES_93611.pdf"
+  },
+  {
+   "id": "W7152551508",
+   "title": "AI-Powered Service-Based ADAS Systems: A Preliminary Systematic Literature Review",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Van Dai Pham",
+     "openalex": "A5017967256"
+    },
+    {
+     "name": "Abdullateef Oluwagbemiga Balogun",
+     "openalex": "A5018768322"
+    },
+    {
+     "name": "Tom Brijs",
+     "openalex": "A5074449880"
+    },
+    {
+     "name": "Geert Wets",
+     "openalex": "A5064520786"
+    },
+    {
+     "name": "Thi M. D. Tran",
+     "openalex": "A5061052524"
+    }
+   ],
+   "year": "2025",
+   "date": "2025-07-03",
+   "type": "conference",
+   "venue": "International Conference on Electrical, Computer and Energy Technologies (ICECET)",
+   "volume": "",
+   "issue": "",
+   "pages": "1-6",
+   "doi": "10.1109/icecet63943.2025.11472208",
+   "url": "https://doi.org/10.1109/icecet63943.2025.11472208",
+   "pdf": ""
+  },
+  {
+   "id": "W7152380790",
+   "title": "Bridging the Domain Language Divide in Automatic Multiplatform Single Page Application Generation with Knowledge Graph",
+   "authors": [
+    {
+     "name": "Le Yen Chi Pham",
+     "openalex": "A5133268386"
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Minh Khue Hoang",
+     "openalex": "A5157078565"
+    },
+    {
+     "name": "Dang Duc Anh Nguyen",
+     "openalex": "A5157158409"
+    },
+    {
+     "name": "Quang Tung Ta",
+     "openalex": "A5127726447"
+    }
+   ],
+   "year": "2025",
+   "date": "2025-07-03",
+   "type": "conference",
+   "venue": "International Conference on Electrical, Computer and Energy Technologies (ICECET)",
+   "volume": "",
+   "issue": "",
+   "pages": "1-6",
+   "doi": "10.1109/icecet63943.2025.11471982",
+   "url": "https://doi.org/10.1109/icecet63943.2025.11471982",
+   "pdf": ""
+  },
+  {
+   "id": "W4408735145",
+   "title": "Layered microservices architecture: A multitree-based domain-driven approach",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Hieu Dinh Vo",
+     "openalex": "A5084251723"
+    }
+   ],
+   "year": "2025",
+   "date": "2025-03-22",
+   "type": "journal",
+   "venue": "Information and Software Technology",
+   "volume": "183",
+   "issue": "",
+   "pages": "107720",
+   "doi": "10.1016/j.infsof.2025.107720",
+   "url": "https://doi.org/10.1016/j.infsof.2025.107720",
+   "pdf": ""
+  },
+  {
+   "id": "W4402092354",
+   "title": "Modularly Generating Multi-platform Single Page Applications with FrontEnd Patterns",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Cong Van Nguyen",
+     "openalex": "A5111310122"
+    },
+    {
+     "name": "Linh Quang Tran",
+     "openalex": "A5079055482"
+    },
+    {
+     "name": "Khue Minh Hoang",
+     "openalex": "A5106882615"
+    }
+   ],
+   "year": "2024",
+   "date": "2024-09-01",
+   "type": "conference",
+   "venue": "Lecture notes in networks and systems",
+   "volume": "",
+   "issue": "",
+   "pages": "552-562",
+   "doi": "10.1007/978-981-97-5504-2_65",
+   "url": "https://doi.org/10.1007/978-981-97-5504-2_65",
+   "pdf": ""
+  },
+  {
+   "id": "W4402090230",
+   "title": "JSONA – From JSON to Annotations and Back: A Generative Software Development Perspective",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    }
+   ],
+   "year": "2024",
+   "date": "2024-09-01",
+   "type": "conference",
+   "venue": "Lecture notes in networks and systems",
+   "volume": "",
+   "issue": "",
+   "pages": "541-551",
+   "doi": "10.1007/978-981-97-5504-2_64",
+   "url": "https://doi.org/10.1007/978-981-97-5504-2_64",
+   "pdf": ""
+  },
+  {
+   "id": "W4396838535",
+   "title": "Managing Complexity in Microservices Architecture: A Nested Multitree Domain-Driven Approach",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Hieu Dinh Vo",
+     "openalex": "A5084251723"
+    }
+   ],
+   "year": "2024",
+   "date": "2024-01-01",
+   "type": "preprint",
+   "venue": "SSRN Electronic Journal",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.2139/ssrn.4825008",
+   "url": "https://doi.org/10.2139/ssrn.4825008",
+   "pdf": ""
+  },
+  {
+   "id": "W4386004679",
+   "title": "On the Principles of Microservice-NoSQL-Based Design for Very Large Scale Software: A Cassandra Case Study",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Van Dai Pham",
+     "openalex": "A5017967256"
+    },
+    {
+     "name": "Cédrick Lunven",
+     "openalex": "A5092666048"
+    },
+    {
+     "name": "Alan Ho",
+     "openalex": ""
+    }
+   ],
+   "year": "2023",
+   "date": "2023-08-20",
+   "type": "conference",
+   "venue": "Lecture notes in networks and systems",
+   "volume": "",
+   "issue": "",
+   "pages": "591-602",
+   "doi": "10.1007/978-981-99-4725-6_70",
+   "url": "https://doi.org/10.1007/978-981-99-4725-6_70",
+   "pdf": ""
+  },
+  {
+   "id": "W4380883582",
+   "title": "AGL: Incorporating behavioral aspects into domain-driven design",
+   "authors": [
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Van-Vinh Le",
+     "openalex": "A5130710042"
+    }
+   ],
+   "year": "2023",
+   "date": "2023-06-16",
+   "type": "journal",
+   "venue": "Information and Software Technology",
+   "volume": "163",
+   "issue": "",
+   "pages": "107284",
+   "doi": "10.1016/j.infsof.2023.107284",
+   "url": "https://doi.org/10.1016/j.infsof.2023.107284",
+   "pdf": ""
+  },
+  {
+   "id": "W4310113584",
+   "title": "Generating Multi-platform Single Page Applications: A Hierarchical Domain-Driven Design Approach",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Anh Phuong Nguyen",
+     "openalex": "A5103226866"
+    },
+    {
+     "name": "Linh Quang Tran",
+     "openalex": "A5079055482"
+    },
+    {
+     "name": "Hong Thi Le",
+     "openalex": "A5064441564"
+    },
+    {
+     "name": "Hai Van-Anh Tong",
+     "openalex": "A5066008955"
+    }
+   ],
+   "year": "2022",
+   "date": "2022-12-01",
+   "type": "conference",
+   "venue": "International Symposium on Information and Communication Technology",
+   "volume": "",
+   "issue": "",
+   "pages": "344-351",
+   "doi": "10.1145/3568562.3568566",
+   "url": "https://doi.org/10.1145/3568562.3568566",
+   "pdf": ""
+  },
+  {
+   "id": "W4285817552",
+   "title": "Towards Generating RESTful Full Stack Software: A Module Based Domain Driven Design Approach",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Ha Thanh Vu",
+     "openalex": "A5048876565"
+    }
+   ],
+   "year": "2022",
+   "date": "2022-07-05",
+   "type": "conference",
+   "venue": "Lecture notes in networks and systems",
+   "volume": "",
+   "issue": "",
+   "pages": "22-32",
+   "doi": "10.1007/978-981-19-3394-3_3",
+   "url": "https://doi.org/10.1007/978-981-19-3394-3_3",
+   "pdf": ""
+  },
+  {
+   "id": "W7239673805",
+   "title": "Applying Software Engineering to Teach Online Project-Based Software Engineering Courses",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Horst Lichter",
+     "openalex": "A5091346056"
+    },
+    {
+     "name": "Selin Aydın",
+     "openalex": "A5003955995"
+    },
+    {
+     "name": "Thanwadee T. Sunetnanta",
+     "openalex": "A5109446153"
+    },
+    {
+     "name": "Toni Anwar",
+     "openalex": "A5129344103"
+    }
+   ],
+   "year": "2021",
+   "date": "2021-12-31",
+   "type": "conference",
+   "venue": "CEUR Workshop Proceedings",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://ceur-ws.org/Vol-3062/Paper05_SEED.pdf",
+   "pdf": "https://ceur-ws.org/Vol-3062/Paper05_SEED.pdf"
+  },
+  {
+   "id": "W3202322700",
+   "title": "Model‐based automatic grading of object‐oriented programming assignments",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    }
+   ],
+   "year": "2021",
+   "date": "2021-10-05",
+   "type": "journal",
+   "venue": "Computer Applications in Engineering Education",
+   "volume": "30",
+   "issue": "2",
+   "pages": "435-457",
+   "doi": "10.1002/cae.22464",
+   "url": "https://doi.org/10.1002/cae.22464",
+   "pdf": ""
+  },
+  {
+   "id": "W2990563466",
+   "title": "Generative software module development for domain-driven design with annotation-based domain specific language",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Viet-Ha Nguyen",
+     "openalex": "A5100825834"
+    }
+   ],
+   "year": "2019",
+   "date": "2019-11-29",
+   "type": "journal",
+   "venue": "Information and Software Technology",
+   "volume": "120",
+   "issue": "",
+   "pages": "106239",
+   "doi": "10.1016/j.infsof.2019.106239",
+   "url": "https://doi.org/10.1016/j.infsof.2019.106239",
+   "pdf": ""
+  },
+  {
+   "id": "W2995994695",
+   "title": "jDomainApp: A Module-Based Domain-Driven Software Framework",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Ha Thanh Vu",
+     "openalex": "A5048876565"
+    }
+   ],
+   "year": "2019",
+   "date": "2019-01-01",
+   "type": "conference",
+   "venue": "International Symposium on Information and Communication Technology",
+   "volume": "",
+   "issue": "",
+   "pages": "399-406",
+   "doi": "10.1145/3368926.3369657",
+   "url": "https://doi.org/10.1145/3368926.3369657",
+   "pdf": ""
+  },
+  {
+   "id": "W2899371231",
+   "title": "USL: A Domain-Specific Language for Precise Specification of Use Cases and Its Transformations",
+   "authors": [
+    {
+     "name": "Chu Thi Minh Hue",
+     "openalex": "A5010901583"
+    },
+    {
+     "name": "Dang Duc Hanh",
+     "openalex": ""
+    },
+    {
+     "name": "Nguyen Ngoc Binh",
+     "openalex": ""
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    }
+   ],
+   "year": "2018",
+   "date": "2018-09-30",
+   "type": "journal",
+   "venue": "Informatica",
+   "volume": "42",
+   "issue": "3",
+   "pages": "",
+   "doi": "10.31449/inf.v42i3.2253",
+   "url": "https://doi.org/10.31449/inf.v42i3.2253",
+   "pdf": "https://www.informatica.si/index.php/informatica/article/download/2253/1193"
+  },
+  {
+   "id": "W2800738691",
+   "title": "On domain driven design using annotation-based domain specific language",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Viet-Ha Nguyen",
+     "openalex": "A5029438391"
+    }
+   ],
+   "year": "2018",
+   "date": "2018-05-08",
+   "type": "journal",
+   "venue": "Computer Languages",
+   "volume": "54",
+   "issue": "",
+   "pages": "199-235",
+   "doi": "10.1016/j.cl.2018.05.001",
+   "url": "https://doi.org/10.1016/j.cl.2018.05.001",
+   "pdf": ""
+  },
+  {
+   "id": "W2771170293",
+   "title": "USL: Towards Precise Specification of Use Cases for Model-Driven Development",
+   "authors": [
+    {
+     "name": "Minh-Hue Chu",
+     "openalex": "A5039651214"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Ngoc-Binh Nguyen",
+     "openalex": "A5010549648"
+    },
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Thi-Hanh Nguyen",
+     "openalex": "A5000079373"
+    }
+   ],
+   "year": "2017",
+   "date": "2017-12-07",
+   "type": "conference",
+   "venue": "International Symposium on Information and Communication Technology",
+   "volume": "",
+   "issue": "",
+   "pages": "401-408",
+   "doi": "10.1145/3155133.3155194",
+   "url": "https://doi.org/10.1145/3155133.3155194",
+   "pdf": ""
+  },
+  {
+   "id": "W2770622074",
+   "title": "Generative software module development: A domain-driven design perspective",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Viet-Ha Nguyen",
+     "openalex": "A5029438391"
+    }
+   ],
+   "year": "2017",
+   "date": "2017-10-01",
+   "type": "conference",
+   "venue": "International Conference on Knowledge and Systems Engineering/Proceedings",
+   "volume": "",
+   "issue": "",
+   "pages": "77-82",
+   "doi": "10.1109/kse.2017.8119438",
+   "url": "https://doi.org/10.1109/kse.2017.8119438",
+   "pdf": ""
+  },
+  {
+   "id": "W2561612103",
+   "title": "Domain-driven design patterns: A metadata-based approach",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Viet-Ha Nguyen",
+     "openalex": "A5029438391"
+    }
+   ],
+   "year": "2016",
+   "date": "2016-11-01",
+   "type": "conference",
+   "venue": "RIVF International Conference on Computing and Communication Technologies (RIVF)",
+   "volume": "2016",
+   "issue": "",
+   "pages": "247-252",
+   "doi": "10.1109/rivf.2016.7800302",
+   "url": "https://doi.org/10.1109/rivf.2016.7800302",
+   "pdf": ""
+  },
+  {
+   "id": "W2558649951",
+   "title": "Domain-driven design using meta-attributes: A DSL-based approach",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Duc-Hanh Dang",
+     "openalex": "A5013345527"
+    },
+    {
+     "name": "Viet-Ha Nguyen",
+     "openalex": "A5029438391"
+    }
+   ],
+   "year": "2016",
+   "date": "2016-10-01",
+   "type": "conference",
+   "venue": "International Conference on Knowledge and Systems Engineering/Proceedings",
+   "volume": "",
+   "issue": "",
+   "pages": "67-72",
+   "doi": "10.1109/kse.2016.7758031",
+   "url": "https://doi.org/10.1109/kse.2016.7758031",
+   "pdf": ""
+  },
+  {
+   "id": "W2247997904",
+   "title": "A Tree-Based, Domain-Oriented Software Architecture for Interactive Object-Oriented Applications",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    }
+   ],
+   "year": "2015",
+   "date": "2015-10-01",
+   "type": "conference",
+   "venue": "International Conference on Knowledge and Systems Engineering/Proceedings",
+   "volume": "",
+   "issue": "",
+   "pages": "19-24",
+   "doi": "10.1109/kse.2015.26",
+   "url": "https://doi.org/10.1109/kse.2015.26",
+   "pdf": ""
+  },
+  {
+   "id": "W2248913496",
+   "title": "A Domain-Oriented, Java Specification Language",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    }
+   ],
+   "year": "2015",
+   "date": "2015-10-01",
+   "type": "conference",
+   "venue": "International Conference on Knowledge and Systems Engineering/Proceedings",
+   "volume": "",
+   "issue": "",
+   "pages": "25-30",
+   "doi": "10.1109/kse.2015.27",
+   "url": "https://doi.org/10.1109/kse.2015.27",
+   "pdf": ""
+  },
+  {
+   "id": "W65747438",
+   "title": "Interacting with AutoMed-DM through Layers of Modelling Abstractions: A Hierarchical, Event-Driven Design",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    }
+   ],
+   "year": "2014",
+   "date": "2014-09-29",
+   "type": "conference",
+   "venue": "Advances in intelligent systems and computing",
+   "volume": "",
+   "issue": "",
+   "pages": "433-446",
+   "doi": "10.1007/978-3-319-11680-8_35",
+   "url": "https://doi.org/10.1007/978-3-319-11680-8_35",
+   "pdf": ""
+  },
+  {
+   "id": "W2119935581",
+   "title": "Robust Data Exchange for Unreliable P2P Networks",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Andrew Charles Smith",
+     "openalex": "A5110839239"
+    },
+    {
+     "name": "Peter McBrien",
+     "openalex": "A5076148599"
+    }
+   ],
+   "year": "2008",
+   "date": "2008-09-01",
+   "type": "conference",
+   "venue": "International Workshop on Database and Expert Systems Applications (DEXA)",
+   "volume": "",
+   "issue": "",
+   "pages": "352-356",
+   "doi": "10.1109/dexa.2008.83",
+   "url": "https://doi.org/10.1109/dexa.2008.83",
+   "pdf": ""
+  },
+  {
+   "id": "W1570597694",
+   "title": "Inter Model Data Integration in a P2P Environment",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Andrew Charles Smith",
+     "openalex": "A5110839239"
+    },
+    {
+     "name": "Peter McBrien",
+     "openalex": "A5076148599"
+    }
+   ],
+   "year": "2007",
+   "date": "2007-01-01",
+   "type": "other",
+   "venue": "",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.doc.ic.ac.uk/~pjm/research/LSM07.pdf",
+   "pdf": ""
+  },
+  {
+   "id": "W1537577633",
+   "title": "An Open Architecture for Ontology-Enabled Content Management Systems: A Case Study in Managing Learning Objects",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Lydia Lau",
+     "openalex": "A5109068917"
+    }
+   ],
+   "year": "2006",
+   "date": "2006-01-01",
+   "type": "conference",
+   "venue": "Lecture notes in computer science",
+   "volume": "",
+   "issue": "",
+   "pages": "772-790",
+   "doi": "10.1007/11914853_47",
+   "url": "https://doi.org/10.1007/11914853_47",
+   "pdf": ""
+  },
+  {
+   "id": "W155215942",
+   "title": "Rodex: Robust data exchange between UAVs and sensors",
+   "authors": [
+    {
+     "name": "Duc Minh Le",
+     "openalex": "A5075098210"
+    },
+    {
+     "name": "Peter McBrien",
+     "openalex": "A5076148599"
+    },
+    {
+     "name": "Andrew Charles Smith",
+     "openalex": "A5110839239"
+    }
+   ],
+   "year": "",
+   "date": "",
+   "type": "conference",
+   "venue": "",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.542.8341",
+   "pdf": ""
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "_help": "Hand edits merged over data/publications.json (which the update script regenerates from OpenAlex). hide: OpenAlex IDs to drop (wrong author, duplicate preprint). overrides: fields to replace for an OpenAlex ID (title, year, type, venue, topics, pdf...). add: papers OpenAlex does not have; authors may be plain names. type is one of journal, conference, preprint, chapter, book, thesis, other.",
+  "hide": [
+    "W4396838535"
+  ],
+  "overrides": {
+    "W1570597694": { "type": "conference", "venue": "DBISP2P 2007" },
+    "W155215942": { "year": "2007", "venue": "SEAS DTC Technical Conference", "title": "RoDEx: Robust Data Exchange between UAVs and Sensors" }
+  },
+  "add": [
+    {
+      "id": "scholar-rodex-2008",
+      "title": "RoDEx: Robust Data Exchange for Unreliable Networks",
+      "authors": ["Duc Minh Le", "Peter McBrien", "Andrew Charles Smith"],
+      "year": "2008",
+      "type": "conference",
+      "venue": "3rd SEAS DTC Technical Conference"
+    },
+    {
+      "id": "scholar-rodex-2006",
+      "title": "Robust Application-layer Data Exchange Protocols for Networks of Semi-autonomous Vehicles (RoDeX)",
+      "authors": ["Duc Minh Le", "Peter McBrien", "Andrew Charles Smith"],
+      "year": "2006",
+      "type": "conference",
+      "venue": "1st SEAS DTC Technical Conference, Edinburgh, UK"
+    }
+  ]
+}

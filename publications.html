@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications — SWE Lab, Swinburne Vietnam</title>
+  <meta name="description" content="Journal articles, conference papers and other publications by members of SWE Lab (Software Lab), Swinburne Vietnam.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="publications">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs"><a href="index.html">Home</a> / Publications</div>
+        <h1>Publications</h1>
+        <p>Journal articles, conference papers and other work by SWE Lab members.
+          Search, or filter by year, type and topic.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0">
+      <div class="container">
+        <div class="pub-summary" id="pub-summary"></div>
+        <div class="pub-controls">
+          <input id="f-q" type="search" placeholder="Search title, author or venue…" aria-label="Search publications">
+          <select id="f-year" aria-label="Filter by year"></select>
+          <select id="f-type" aria-label="Filter by type"></select>
+          <select id="f-topic" aria-label="Filter by topic"></select>
+        </div>
+        <div class="pub-count" id="pub-count"></div>
+        <div id="pub-list"></div>
+        <p class="source-note" id="source-note"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

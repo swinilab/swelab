@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 328 108" width="328" height="108" role="img" aria-label="SWE Lab">
+  <path fill="#FFFFFF" d="M78 0H31.5A31.5 31.5 0 0 0 31.5 63H46.5V37H31.5A5.5 5.5 0 0 1 31.5 26H78Z"/>
+  <path fill="#ED1C2E" d="M0 100H46.5A31.5 31.5 0 0 0 46.5 37V63A5.5 5.5 0 0 1 46.5 74H0Z"/>
+  <path fill="#FFFFFF" d="M90 0H118L134 53.33 150 0H178L194 53.33 210 0H238L208 100H180L164 46.67 148 100H120Z"/>
+  <circle fill="#ED1C2E" cx="164" cy="88.5" r="8.5"/>
+  <path fill="#ED1C2E" d="M250 0H320V26H276V37H312V63H276V74H320V100H250Z"/>
+</svg>
