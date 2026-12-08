@@ -1,5 +1,5 @@
 {
-  "_help": "Lab members, shown on members.html and used to bold names in publications. Groups with no members are hidden. Fields: name, role, affiliation, bio, interests[], photo (path, e.g. assets/img/people/x.jpg), openalex (OpenAlex author ID: publications are fetched for it), scholar (Google Scholar user ID), aliases[] (other spellings of the name in author lists), links {website, github, email}.",
+  "_help": "Lab members, shown on members.html and used to bold names in publications. Groups with no members are hidden. Fields: name, role, affiliation, bio, interests[], photo (path, e.g. assets/img/people/x.jpg), openalex (OpenAlex author ID: publications are fetched for it), scholar (Google Scholar user ID), aliases[] (other spellings of the name in author lists), github (GitHub username), links {website, github, email}.",
   "groups": [
     {
       "id": "lead",
@@ -19,15 +19,246 @@
           "photo": "",
           "openalex": "A5075098210",
           "scholar": "00lG87wAAAAJ",
-          "aliases": ["Duc Minh Le", "Duc-Minh Le", "D. M. Le", "DM Le", "M. Le Duc"],
-          "links": {}
+          "aliases": [
+            "Duc Minh Le",
+            "Duc-Minh Le",
+            "D. M. Le",
+            "DM Le",
+            "M. Le Duc"
+          ],
+          "links": {
+            "github": "https://github.com/ducmle"
+          },
+          "github": "ducmle"
         }
       ]
     },
-    { "id": "staff", "title": "Academic staff", "members": [] },
-    { "id": "phd", "title": "PhD students", "members": [] },
-    { "id": "master", "title": "Master's students", "members": [] },
-    { "id": "undergrad", "title": "Undergraduate researchers", "members": [] },
-    { "id": "alumni", "title": "Alumni", "members": [] }
+    {
+      "id": "members",
+      "title": "Members",
+      "members": [
+        {
+          "name": "Angelina",
+          "github": "bbyyangie",
+          "links": {
+            "github": "https://github.com/bbyyangie"
+          }
+        },
+        {
+          "name": "Dang Duc Minh",
+          "github": "mikedevman",
+          "links": {
+            "github": "https://github.com/mikedevman"
+          }
+        },
+        {
+          "name": "Dang Duy Bach",
+          "github": "hzn5937",
+          "links": {
+            "github": "https://github.com/hzn5937"
+          }
+        },
+        {
+          "name": "Henry Hoang",
+          "github": "KhueHoangMinh",
+          "links": {
+            "github": "https://github.com/KhueHoangMinh"
+          }
+        },
+        {
+          "name": "Hussaini Mamman",
+          "github": "hmamman",
+          "links": {
+            "github": "https://github.com/hmamman"
+          }
+        },
+        {
+          "name": "HuyVu",
+          "github": "SoujuRei",
+          "links": {
+            "github": "https://github.com/SoujuRei"
+          }
+        },
+        {
+          "name": "Martelle",
+          "github": "MartelleV",
+          "links": {
+            "github": "https://github.com/MartelleV"
+          }
+        },
+        {
+          "name": "Md. Mohibul Alam",
+          "github": "MohibulAlamjr",
+          "links": {
+            "github": "https://github.com/MohibulAlamjr"
+          }
+        },
+        {
+          "name": "Nguyen Dinh Tung Duong",
+          "github": "sunnie2266",
+          "links": {
+            "github": "https://github.com/sunnie2266"
+          }
+        },
+        {
+          "name": "nhatlam",
+          "github": "sbsbnnl",
+          "links": {
+            "github": "https://github.com/sbsbnnl"
+          }
+        },
+        {
+          "name": "solar",
+          "github": "solar11781",
+          "links": {
+            "github": "https://github.com/solar11781"
+          }
+        },
+        {
+          "name": "Thant Zin Moe",
+          "github": "tzm5414",
+          "links": {
+            "github": "https://github.com/tzm5414"
+          }
+        },
+        {
+          "name": "tranminhhai",
+          "github": "0ceanya",
+          "links": {
+            "github": "https://github.com/0ceanya"
+          }
+        },
+        {
+          "name": "Van Dai",
+          "github": "vandaipham",
+          "links": {
+            "github": "https://github.com/vandaipham"
+          }
+        },
+        {
+          "name": "Vu Xuan Sang",
+          "github": "104180388",
+          "links": {
+            "github": "https://github.com/104180388"
+          }
+        },
+        {
+          "name": "Vũ Ngọc Bình",
+          "github": "vungocbinh2009",
+          "links": {
+            "github": "https://github.com/vungocbinh2009"
+          }
+        },
+        {
+          "name": "Bcccch",
+          "github": "Bcccch",
+          "links": {
+            "github": "https://github.com/Bcccch"
+          }
+        },
+        {
+          "name": "bharlow058",
+          "github": "bharlow058",
+          "links": {
+            "github": "https://github.com/bharlow058"
+          }
+        },
+        {
+          "name": "Bill2926",
+          "github": "Bill2926",
+          "links": {
+            "github": "https://github.com/Bill2926"
+          }
+        },
+        {
+          "name": "congnv8192",
+          "github": "congnv8192",
+          "links": {
+            "github": "https://github.com/congnv8192"
+          }
+        },
+        {
+          "name": "denisle06",
+          "github": "denisle06",
+          "links": {
+            "github": "https://github.com/denisle06"
+          }
+        },
+        {
+          "name": "HoangDIO",
+          "github": "HoangDIO",
+          "links": {
+            "github": "https://github.com/HoangDIO"
+          }
+        },
+        {
+          "name": "lupin9898",
+          "github": "lupin9898",
+          "links": {
+            "github": "https://github.com/lupin9898"
+          }
+        },
+        {
+          "name": "Minhzxje",
+          "github": "Minhzxje",
+          "links": {
+            "github": "https://github.com/Minhzxje"
+          }
+        },
+        {
+          "name": "mqb1",
+          "github": "mqb1",
+          "links": {
+            "github": "https://github.com/mqb1"
+          }
+        },
+        {
+          "name": "NguyenMToan",
+          "github": "NguyenMToan",
+          "links": {
+            "github": "https://github.com/NguyenMToan"
+          }
+        },
+        {
+          "name": "ThiTranWork",
+          "github": "ThiTranWork",
+          "links": {
+            "github": "https://github.com/ThiTranWork"
+          }
+        },
+        {
+          "name": "tuanminhtran1012",
+          "github": "tuanminhtran1012",
+          "links": {
+            "github": "https://github.com/tuanminhtran1012"
+          }
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "title": "Academic staff",
+      "members": []
+    },
+    {
+      "id": "phd",
+      "title": "PhD students",
+      "members": []
+    },
+    {
+      "id": "master",
+      "title": "Master's students",
+      "members": []
+    },
+    {
+      "id": "undergrad",
+      "title": "Undergraduate researchers",
+      "members": []
+    },
+    {
+      "id": "alumni",
+      "title": "Alumni",
+      "members": []
+    }
   ]
 }

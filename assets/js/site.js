@@ -306,9 +306,11 @@ function personCard(m) {
   const links = memberLinks(m).map(([u, l]) => `<a href="${esc(u)}">${esc(l)}</a>`).join("");
   return `<div class="card person">
       ${avatar(m)}
-      <h3>${esc(m.name)}</h3>
-      ${m.role ? `<div class="role">${esc(m.role)}</div>` : ""}
-      ${links ? `<div class="links">${links}</div>` : ""}
+      <div>
+        <h3>${esc(m.name)}</h3>
+        ${m.role ? `<div class="role">${esc(m.role)}</div>` : ""}
+        ${links ? `<div class="links">${links}</div>` : ""}
+      </div>
     </div>`;
 }
 
