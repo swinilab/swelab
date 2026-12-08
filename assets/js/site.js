@@ -155,11 +155,19 @@ function buildData(raw, extra, members, research) {
     }
     return pub;
   });
+  // Only the last N calendar years (plus accepted papers dated later), if recent_years is set.
+  const recentYears = Number(extra.recent_years) || 0;
+  const sinceYear = recentYears ? new Date().getFullYear() - recentYears + 1 : null;
+  if (sinceYear) {
+    const kept = pubs.filter((p) => Number(p.year) >= sinceYear);
+    pubs.length = 0;
+    pubs.push(...kept);
+  }
   // Newest year first; within a year, hand-added (newest, not yet indexed) papers first, then by date.
   pubs.sort((a, b) => b.year.localeCompare(a.year) || (b.manual === true) - (a.manual === true)
     || (b.date || "").localeCompare(a.date || "") || a.order - b.order);
   const isMember = (a) => (a.openalex && memberIds.has(a.openalex)) || memberNames.has(normName(a.name));
-  return { raw, pubs, members, themes, isMember };
+  return { raw, pubs, members, themes, isMember, sinceYear };
 }
 
 function countBy(pubs) {
@@ -217,7 +225,9 @@ async function renderHome() {
   const c = countBy(data.pubs);
 
   $("#hero-stats").innerHTML = [
-    [c.total, "Publications"], [c.journal, "Journal articles"], [c.conference, "Conference papers"], [c.first ?? "–", "Publishing since"],
+    [c.total, data.sinceYear ? `Publications since ${data.sinceYear}` : "Publications"],
+    [c.journal, "Journal articles"], [c.conference, "Conference papers"],
+    [data.pubs.filter((p) => p.code).length, "Papers with code"],
   ].map(([n, l]) => `<div class="stat"><strong>${esc(n)}</strong><span>${esc(l)}</span></div>`).join("");
 
   $("#themes").innerHTML = data.themes.map((t, i) => `
@@ -361,8 +371,13 @@ async function renderPublicationsPage() {
   $("#f-topic").innerHTML = `<option value="">All topics</option>${themes.map((t) => `<option value="${esc(t.id)}">${esc(t.title)}</option>`).join("")}`;
 
   const lead = (data.members.groups || []).find((g) => g.highlight)?.members?.[0];
-  $("#source-note").innerHTML = `Collected from <a href="https://openalex.org/">OpenAlex</a>${raw.generated ? ` on ${esc(raw.generated.slice(0, 10))}` : ""}
-    and checked against ${lead?.scholar ? `the <a href="${scholarUrl(lead.scholar)}">Google Scholar profile</a> of ${esc(lead.name)}` : "Google Scholar"}.
+  const scholarLink = lead?.scholar ? `the <a href="${scholarUrl(lead.scholar)}">Google Scholar profile</a> of ${esc(lead.name)}` : "Google Scholar";
+  $("#pub-scope").textContent = data.sinceYear
+    ? `Journal articles, conference papers and other work by SWE Lab members since ${data.sinceYear}. Search, or filter by year, type and topic.`
+    : "Journal articles, conference papers and other work by SWE Lab members. Search, or filter by year, type and topic.";
+  $("#source-note").innerHTML = (data.sinceYear ? `This list covers ${data.sinceYear} onwards; for earlier work see ${scholarLink}. ` : "")
+    + `Collected from <a href="https://openalex.org/">OpenAlex</a>${raw.generated ? ` on ${esc(raw.generated.slice(0, 10))}` : ""}
+    and checked against ${scholarLink}.
     Missing or wrong entry? Write to <a href="mailto:${SITE.email}">${SITE.email}</a>.`;
 
   const params = new URLSearchParams(location.search);

@@ -19,7 +19,7 @@ Most content lives in JSON files under `data/`. Each file starts with a `_help` 
 |---|---|
 | People (name, role, bio, photo, links) | `data/members.json` |
 | Research themes on the home page and the Topic filter | `data/research.json` |
-| Hide, fix or add a publication | `data/publications-extra.json` |
+| Hide, fix or add a publication; how many recent years to list (`recent_years`, now 3) | `data/publications-extra.json` |
 | Hero text and section titles | `index.html` |
 | Lab name, contact email, menu | `SITE` and `NAV` at the top of `assets/js/site.js` |
 | Colours and fonts | `:root` at the top of `assets/css/style.css` |

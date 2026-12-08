@@ -1,5 +1,7 @@
 {
   "_help": "Hand edits merged over data/publications.json (which the update script regenerates from OpenAlex). hide: OpenAlex IDs to drop (wrong author, duplicate preprint). overrides: fields to replace for an OpenAlex ID (title, year, type, venue, topics, pdf...). add: papers OpenAlex does not have yet (new or accepted papers); authors may be plain names; within a year they are listed before OpenAlex papers, in the order written here. Optional fields: status (e.g. 'To appear'), code (repository URL), links [{label, url}], topics [theme ids from research.json], doi, pdf. type is one of journal, conference, preprint, chapter, book, thesis, other. When OpenAlex later lists an added paper, delete it here to avoid a duplicate.",
+  "recent_years": 3,
+  "_recent_years_help": "The site lists only publications from the last N calendar years (counting the current year), plus accepted papers dated later. Set to 0 to list everything.",
   "hide": [
     "W4396838535"
   ],
@@ -10,12 +12,12 @@
   "add": [
     {
       "id": "iciit2027-validation4llmagents",
-      "title": "A Benchmark for the Validation Capabilities of LLM-based Software Agents",
-      "authors": [],
+      "title": "Beyond Verification: An Empirical Study of Intent Validation in LLM-Based Requirements Engineering",
+      "authors": ["Duc Manh Nguyen", "Nhat Lam Nguyen", "Minh Hai Tran", "Duc Minh Dang", "Huy Chris Vu", "Anh Duc Le", "Duc Minh Le", "Van Cong Nguyen"],
       "year": "2027",
       "type": "conference",
       "venue": "International Conference on Intelligent Information Technology (ICIIT 2027)",
-      "status": "To appear",
+      "status": "Accepted, to appear",
       "code": "https://github.com/swinilab/validation4llmagents",
       "topics": ["agentic", "ai4se"]
     },
