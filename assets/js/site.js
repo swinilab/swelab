@@ -367,7 +367,7 @@ async function renderHome() {
 
 function avatar(m) {
   return m.photo
-    ? `<img class="avatar" src="${esc(m.photo)}" alt="${esc(m.name)}" loading="lazy">`
+    ? `<div class="avatar has-photo"><img src="${esc(m.photo)}" alt="${esc(m.name)}" loading="lazy"></div>`
     : `<div class="avatar" aria-hidden="true">${esc(initials(m.name))}</div>`;
 }
 
