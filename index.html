@@ -28,10 +28,31 @@
           <a class="btn btn-dark" href="members.html">Members <span class="arrow"></span></a>
         </div>
       </div>
-      <div class="hero-panel">
-        <img class="hero-photo" src="assets/img/lab.jpg" alt="Students presenting and discussing research in the lab" fetchpriority="high">
+      <div class="hero-panel" aria-roledescription="carousel" aria-label="Photos from the lab">
+        <!-- Slides: --pos / --origin / --zoom frame each photo inside the panel. -->
+        <div class="slides">
+          <figure class="slide active">
+            <img src="assets/img/lab.jpg" alt="Students presenting and discussing research in the lab" fetchpriority="high"
+                 style="--pos: 0% 50%; --origin: 85% 100%; --zoom: 1.3">
+          </figure>
+          <figure class="slide">
+            <img src="assets/img/hero/seminar-1.jpg" alt="Dr. Duc Minh Le presenting research to students in the lab" decoding="async"
+                 style="--pos: 50% 42%; --origin: 46% 45%; --zoom: 1.05">
+          </figure>
+          <figure class="slide">
+            <img src="assets/img/hero/teamwork.jpg" alt="Students working together on their laptops around a lab table" decoding="async"
+                 style="--pos: 50% 55%; --origin: 52% 55%; --zoom: 1.05">
+          </figure>
+          <figure class="slide">
+            <img src="assets/img/hero/seminar-2.jpg" alt="Dr. Duc Minh Le explaining a formal model on the screen during a lab seminar" decoding="async"
+                 style="--pos: 50% 45%; --origin: 52% 48%; --zoom: 1.05">
+          </figure>
+        </div>
         <span class="hero-shade" aria-hidden="true"></span>
-        <div class="hero-caption">SWE Lab · Swinburne Vietnam</div>
+        <div class="hero-foot">
+          <div class="hero-caption">SWE Lab · Swinburne Vietnam</div>
+          <div class="slide-controls" hidden></div>
+        </div>
       </div>
     </section>
 

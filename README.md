@@ -21,6 +21,7 @@ Most content lives in JSON files under `data/`. Each file starts with a `_help` 
 | Research themes on the home page and the Topic filter | `data/research.json` |
 | Hide, fix or add a publication; how many recent years to list (`recent_years`, now 3) | `data/publications-extra.json` |
 | Hero text and section titles | `index.html` |
+| Home slideshow photos: one `<figure class="slide">` each in `index.html`; files in `assets/img/hero/` (`--pos`, `--origin`, `--zoom` on the `<img>` set the framing) | `index.html` |
 | Lab name, contact email, menu | `SITE` and `NAV` at the top of `assets/js/site.js` |
 | Colours and fonts | `:root` at the top of `assets/css/style.css` |
 | Logo and favicon | `assets/img/` |

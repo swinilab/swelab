@@ -306,6 +306,70 @@ async function copyText(text) {
 
 /* ---------- home ---------- */
 
+// Hero slideshow. The photos are in index.html; this adds the dots and the play/pause button.
+// The red bar under the current dot is a CSS animation: when it fills up, the next photo comes in,
+// so pausing that animation (hover, keyboard focus, pause button, hidden tab) pauses the slideshow.
+function heroSlides() {
+  const panel = $(".hero-panel");
+  const slides = panel ? [...panel.querySelectorAll(".slide")] : [];
+  const bar = panel && panel.querySelector(".slide-controls");
+  if (slides.length < 2 || !bar) return;
+  const n = slides.length;
+  const autoplay = !reduceMotion;
+  let current = Math.max(0, slides.findIndex((s) => s.classList.contains("active")));
+
+  bar.innerHTML = slides.map((_, i) =>
+    `<button class="slide-dot" type="button" aria-label="Show photo ${i + 1} of ${n}"></button>`).join("")
+    + (autoplay ? `<button class="slide-toggle" type="button" aria-label="Pause slideshow"></button>` : "");
+  bar.hidden = false;
+  const dots = [...bar.querySelectorAll(".slide-dot")];
+  slides.forEach((s, i) => {
+    s.setAttribute("aria-roledescription", "slide");
+    s.setAttribute("aria-label", `${i + 1} of ${n}`);
+    // An outgoing photo keeps its zoom until it has faded out, so it does not jump.
+    s.addEventListener("transitionend", (e) => {
+      if (e.target === s && !s.classList.contains("active")) s.classList.remove("leaving");
+    });
+  });
+
+  function show(i) {
+    i = (i + n) % n;
+    if (i !== current) {
+      slides[current].classList.replace("active", "leaving");
+      slides[i].classList.remove("leaving");
+      slides[i].classList.add("active");
+      current = i;
+    }
+    slides.forEach((s, k) => s.setAttribute("aria-hidden", String(k !== i)));
+    dots.forEach((d, k) => d.setAttribute("aria-current", String(k === i)));
+  }
+  show(current);
+
+  dots.forEach((d, i) => d.addEventListener("click", () => show(i)));
+  if (!autoplay) return;
+
+  bar.classList.add("playing");
+  bar.addEventListener("animationend", (e) => {
+    if (e.animationName === "slideFill" && e.target.getAttribute("aria-current") === "true") show(current + 1);
+  });
+  const toggle = bar.querySelector(".slide-toggle");
+  toggle.addEventListener("click", () => {
+    const paused = panel.classList.toggle("paused");
+    toggle.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
+  });
+  document.addEventListener("visibilitychange", () => panel.classList.toggle("tab-hidden", document.hidden));
+
+  // Swipe left / right on touch screens.
+  let x0 = null;
+  panel.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  panel.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+}
+
 async function renderHome() {
   let data;
   try { data = await loadData(); } catch (e) { showError($("#recent-pubs"), e); return; }
@@ -533,7 +597,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderHeader();
   renderFooter();
   const page = document.body.dataset.page;
-  if (page === "home") renderHome();
+  if (page === "home") { heroSlides(); renderHome(); }
   else if (page === "publications") renderPublicationsPage();
   else if (page === "members") renderMembersPage();
 });
