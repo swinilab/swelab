@@ -80,7 +80,10 @@
           "github": "mikedevman",
           "links": {
             "github": "https://github.com/mikedevman"
-          }
+          },
+          "aliases": [
+            "Duc Minh Dang"
+          ]
         },
         {
           "name": "Dang Duy Bach",
@@ -90,7 +93,7 @@
           }
         },
         {
-          "name": "HuyVu",
+          "name": "Huy Chris Vu",
           "github": "SoujuRei",
           "links": {
             "github": "https://github.com/SoujuRei"
@@ -131,11 +134,14 @@
           ]
         },
         {
-          "name": "nhatlam",
+          "name": "Nguyen Nhat Lam",
           "github": "sbsbnnl",
           "links": {
             "github": "https://github.com/sbsbnnl"
-          }
+          },
+          "aliases": [
+            "Nhat Lam Nguyen"
+          ]
         },
         {
           "name": "solar",
@@ -145,11 +151,14 @@
           }
         },
         {
-          "name": "tranminhhai",
+          "name": "Tran Minh Hai",
           "github": "0ceanya",
           "links": {
             "github": "https://github.com/0ceanya"
-          }
+          },
+          "aliases": [
+            "Minh Hai Tran"
+          ]
         },
         {
           "name": "Vu Xuan Sang",
