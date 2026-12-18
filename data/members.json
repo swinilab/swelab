@@ -97,21 +97,21 @@
           }
         },
         {
-          "name": "Md. Mohibul Alam",
-          "github": "MohibulAlamjr",
-          "links": {
-            "github": "https://github.com/MohibulAlamjr"
-          }
-        },
-        {
-          "name": "Nguyen Anh Duc",
+          "name": "Le Anh Duc",
           "github": "denisle06",
           "links": {
             "github": "https://github.com/denisle06"
           },
           "aliases": [
-            "Anh Duc Nguyen"
+            "Anh Duc Le"
           ]
+        },
+        {
+          "name": "Md. Mohibul Alam",
+          "github": "MohibulAlamjr",
+          "links": {
+            "github": "https://github.com/MohibulAlamjr"
+          }
         },
         {
           "name": "Nguyen Dinh Tung Duong",
